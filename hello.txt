@@ -27,3 +27,4 @@
   hello mxp
   hello mxp
   hello mxp
+python.name
